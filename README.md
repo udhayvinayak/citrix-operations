@@ -34,7 +34,7 @@ While many legacy enterprise environments still reference **XenApp / XenDesktop*
 
 ## Author
 
-**G D Udhayvinayak** — Microsoft 365 Lead | Cloud & Infrastructure Operations | Citrix | Azure Certified (AZ-104) | ITIL Certified | Preparing for **SC-300**
+**Udhayvinayak G D** — Microsoft 365 Lead | Cloud & Infrastructure Operations | Citrix | Azure Certified (AZ-104) | ITIL Certified | Preparing for **SC-300**
 
 ## License
 
